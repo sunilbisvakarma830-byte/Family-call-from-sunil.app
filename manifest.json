@@ -3,28 +3,28 @@
   "short_name": "Family Call",
   "description": "Family Call from Sunil - Chat, Voice Call and Video Call with your family and partner. Safe and Private.",
   "lang": "hi",
-  "start_url": "/Family-call-from-sunil.app/",
-  "scope": "/Family-call-from-sunil.app/",
   "display": "standalone",
   "orientation": "portrait",
+  "start_url": "https://sunilbisvakarma830-byte.github.io/Family-call-from-sunil.app/",
+  "scope": "https://sunilbisvakarma830-byte.github.io/Family-call-from-sunil.app/",
   "background_color": "#ffffff",
   "theme_color": "#ff4d8d",
   "categories": ["social", "communication"],
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "https://sunilbisvakarma830-byte.github.io/Family-call-from-sunil.app/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "https://sunilbisvakarma830-byte.github.io/Family-call-from-sunil.app/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "https://sunilbisvakarma830-byte.github.io/Family-call-from-sunil.app/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
